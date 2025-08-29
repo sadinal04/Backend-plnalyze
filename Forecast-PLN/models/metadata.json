@@ -1,0 +1,2077 @@
+{
+  "[UIW ACEH] ULP KUTACANE": {
+    "service": "[UIW ACEH] ULP KUTACANE",
+    "mae": 81.33359781901042,
+    "mape": 21.016666769897373,
+    "last_trained_at": "2025-08-28T04:42:49.751510Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KUTA BINJIE (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH KUTA BINJIE (SCADA)",
+    "mae": 135.84006713867188,
+    "mape": 276.06960590353634,
+    "last_trained_at": "2025-08-28T04:42:49.849517Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] KANTOR PELAYANAN KUTA BINJEI": {
+    "service": "[UIW ACEH] KANTOR PELAYANAN KUTA BINJEI",
+    "mae": 297.5,
+    "mape": 186.78358387019807,
+    "last_trained_at": "2025-08-28T04:42:49.944507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] ULPLTD LAMNO (SCADA)": {
+    "service": "[UIW ACEH - UP2D] ULPLTD LAMNO (SCADA)",
+    "mae": 364.85931396484375,
+    "mape": 1779.8719407811618,
+    "last_trained_at": "2025-08-28T04:42:50.076505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH TRIENG GADENG(SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH TRIENG GADENG(SCADA)",
+    "mae": 57.250335693359375,
+    "mape": 12.285531966698034,
+    "last_trained_at": "2025-08-28T04:42:50.187506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SP ULIM (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SP ULIM (SCADA)",
+    "mae": 61.14274270193918,
+    "mape": 146.41970485124074,
+    "last_trained_at": "2025-08-28T04:42:50.288511Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LANGSA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LANGSA (SCADA)",
+    "mae": 10.20004576994107,
+    "mape": 10.500045193954053,
+    "last_trained_at": "2025-08-28T04:42:50.400506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI TUALANG CUT (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI TUALANG CUT (SCADA)",
+    "mae": 0.4348589027118262,
+    "mape": 0.6490289928562211,
+    "last_trained_at": "2025-08-28T04:42:50.558506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI LANGSA (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI LANGSA (SCADA)",
+    "mae": 4.041736602841412,
+    "mape": 2.322890062504029,
+    "last_trained_at": "2025-08-28T04:42:50.687507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH JANARATA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH JANARATA (SCADA)",
+    "mae": 30.168922424316406,
+    "mape": 100.50343153968689,
+    "last_trained_at": "2025-08-28T04:42:50.816508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LAMPAHAN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LAMPAHAN (SCADA)",
+    "mae": 126.1016021758318,
+    "mape": 58.6612593795313,
+    "last_trained_at": "2025-08-28T04:42:50.947515Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP JANARATA (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP JANARATA (FO TELKOM KE FO ICON)",
+    "mae": 37.59985580444336,
+    "mape": 32.01952753035949,
+    "last_trained_at": "2025-08-28T04:42:51.051506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI JANTHO (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI JANTHO (SCADA)",
+    "mae": 23.9414642374497,
+    "mape": 1190.1142458865634,
+    "last_trained_at": "2025-08-28T04:42:51.185507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI JANTHO (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI JANTHO (SCADA)",
+    "mae": 130.34056973439874,
+    "mape": 375.1595308980981,
+    "last_trained_at": "2025-08-28T04:42:51.329515Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP JANTHO": {
+    "service": "[UIW ACEH] ULP JANTHO",
+    "mae": 77.95449829124848,
+    "mape": 104.2030179434055,
+    "last_trained_at": "2025-08-28T04:42:51.452514Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] GH JANTHO (APKT)": {
+    "service": "[UIW ACEH] GH JANTHO (APKT)",
+    "mae": 61.10016479520131,
+    "mape": 35.03071816789543,
+    "last_trained_at": "2025-08-28T04:42:51.579518Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI JANTHO": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI JANTHO",
+    "mae": 166.48400675465354,
+    "mape": 50.90467301485456,
+    "last_trained_at": "2025-08-28T04:42:51.725506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI LANGSA": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI LANGSA",
+    "mae": 89.33333333333333,
+    "mape": 113.08016877637131,
+    "last_trained_at": "2025-08-28T04:42:51.816513Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI TUALANG CUT": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI TUALANG CUT",
+    "mae": 89.33333333333333,
+    "mape": 113.08016877637131,
+    "last_trained_at": "2025-08-28T04:42:51.903509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH PT MIFA II (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH PT MIFA II (SCADA)",
+    "mae": 87.47137705316872,
+    "mape": 36.16233781794538,
+    "last_trained_at": "2025-08-28T04:42:52.032516Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP GANDAPURA": {
+    "service": "[UIW ACEH] ULP GANDAPURA",
+    "mae": 309.6664581298828,
+    "mape": 97.75383790630356,
+    "last_trained_at": "2025-08-28T04:42:52.136506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SINGKIL (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SINGKIL (SCADA)",
+    "mae": 0.32906055450439453,
+    "mape": 0.7848403676788627,
+    "last_trained_at": "2025-08-28T04:42:52.275505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH RSU SIGLI (SCADA) ": {
+    "service": "[UIW ACEH - UP2D] GH RSU SIGLI (SCADA) ",
+    "mae": 25.40000001192093,
+    "mape": 18.405797209821344,
+    "last_trained_at": "2025-08-28T04:42:52.362512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP SINGKIL": {
+    "service": "[UIW ACEH] ULP SINGKIL",
+    "mae": 57.13703918457031,
+    "mape": 37.75884188178094,
+    "last_trained_at": "2025-08-28T04:42:52.491519Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP TAPAK TUAN (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP TAPAK TUAN (FO TELKOM KE FO ICON)",
+    "mae": 49.66677856010691,
+    "mape": 41.7366841503069,
+    "last_trained_at": "2025-08-28T04:42:52.626512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH BALOHAN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH BALOHAN (SCADA)",
+    "mae": 23.1670328797384,
+    "mape": 17.160593078132667,
+    "last_trained_at": "2025-08-28T04:42:52.731506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KERAMAT (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH KERAMAT (SCADA)",
+    "mae": 127.79919891357422,
+    "mape": 195.15958479984565,
+    "last_trained_at": "2025-08-28T04:42:52.837507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KOTA FAJAR (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH KOTA FAJAR (SCADA)",
+    "mae": 11.235296885172525,
+    "mape": 32.0942331583072,
+    "last_trained_at": "2025-08-28T04:42:52.958509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH BAKONGAN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH BAKONGAN (SCADA)",
+    "mae": 8.0003293355306,
+    "mape": 12.059553104748586,
+    "last_trained_at": "2025-08-28T04:42:53.066508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KOTA FAJAR (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP KOTA FAJAR (FO TELKOM KE FO ICON)",
+    "mae": 37.167032877604164,
+    "mape": 185.83306394977336,
+    "last_trained_at": "2025-08-28T04:42:53.184518Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP LHOKSUKON": {
+    "service": "[UIW ACEH] ULP LHOKSUKON",
+    "mae": 569.0796020507812,
+    "mape": 712.5823820770764,
+    "last_trained_at": "2025-08-28T04:42:53.317506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH ANGKUP ACEH TENGAH (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH ANGKUP ACEH TENGAH (SCADA)",
+    "mae": 73.46339111328125,
+    "mape": 28.654351777743482,
+    "last_trained_at": "2025-08-28T04:42:53.452515Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP TAKENGON (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP TAKENGON (FO TELKOM KE FO ICON)",
+    "mae": 0.5000648498535156,
+    "mape": 0.9805270985347265,
+    "last_trained_at": "2025-08-28T04:42:53.573509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH PULO 3 (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH PULO 3 (SCADA)",
+    "mae": 16.429574148995535,
+    "mape": 3.366668989895393,
+    "last_trained_at": "2025-08-28T04:42:53.696518Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP RIMO": {
+    "service": "[UIW ACEH] ULP RIMO",
+    "mae": 18.64306422642299,
+    "mape": 15.799096378200392,
+    "last_trained_at": "2025-08-28T04:42:53.816506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI MEULABOH (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI MEULABOH (SCADA)",
+    "mae": 60.39984893798828,
+    "mape": 203.635478626598,
+    "last_trained_at": "2025-08-28T04:42:53.936517Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI MEULABOH": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI MEULABOH",
+    "mae": 139.01158491814567,
+    "mape": 181.99041970656165,
+    "last_trained_at": "2025-08-28T04:42:54.072508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI MEULABOH (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI MEULABOH (SCADA)",
+    "mae": 152.3061857229234,
+    "mape": 50.748587675506265,
+    "last_trained_at": "2025-08-28T04:42:54.210507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP SUBULUSSALAM KOTA": {
+    "service": "[UIW ACEH] ULP SUBULUSSALAM KOTA",
+    "mae": 113.00010172526042,
+    "mape": 111.88113363948699,
+    "last_trained_at": "2025-08-28T04:42:54.335506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI TAKENGON (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI TAKENGON (SCADA)",
+    "mae": 36.66683197091334,
+    "mape": 21.442940436956228,
+    "last_trained_at": "2025-08-28T04:42:54.459512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH DEDALU (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH DEDALU (SCADA)",
+    "mae": 17.001687367912382,
+    "mape": 15.182597203594476,
+    "last_trained_at": "2025-08-28T04:42:54.587520Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH PAYA TUMPI (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH PAYA TUMPI (SCADA)",
+    "mae": 574.1649576822917,
+    "mape": 643.970616170659,
+    "last_trained_at": "2025-08-28T04:42:54.696516Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI PANTON (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI PANTON (SCADA)",
+    "mae": 22.23190765422769,
+    "mape": 246.75907649846542,
+    "last_trained_at": "2025-08-28T04:42:54.817506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI PANTON LABU (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI PANTON LABU (SCADA)",
+    "mae": 47.16033656336367,
+    "mape": 61.334497600570245,
+    "last_trained_at": "2025-08-28T04:42:54.950505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI PANTON LABU": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI PANTON LABU",
+    "mae": 113.56405786148805,
+    "mape": 45.25870738083305,
+    "last_trained_at": "2025-08-28T04:42:55.088512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LANGCANG GARAM (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LANGCANG GARAM (SCADA)",
+    "mae": 2.751319886127053,
+    "mape": 2.478764663744625,
+    "last_trained_at": "2025-08-28T04:42:55.226516Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] DCC LHOKSEUMAWE (BACKHAUL SCADA)": {
+    "service": "[UIW ACEH - UP2D] DCC LHOKSEUMAWE (BACKHAUL SCADA)",
+    "mae": 231.50000000116415,
+    "mape": 49.257939601020674,
+    "last_trained_at": "2025-08-28T04:42:55.331512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 LHOKSEUMAWE (ROIP)": {
+    "service": "[UIW ACEH - UP2D] UP3 LHOKSEUMAWE (ROIP)",
+    "mae": 154.33354568559056,
+    "mape": 32.84357696077386,
+    "last_trained_at": "2025-08-28T04:42:55.450512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH CUNDA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH CUNDA (SCADA)",
+    "mae": 317.00000000256114,
+    "mape": 85.89147286834047,
+    "last_trained_at": "2025-08-28T04:42:55.542512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH HAGUE (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH HAGUE (SCADA)",
+    "mae": 207.66680781636387,
+    "mape": 57.00915082827499,
+    "last_trained_at": "2025-08-28T04:42:55.645506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KK PIM": {
+    "service": "[UIW ACEH - UP2D] GH KK PIM",
+    "mae": 68.12519836600404,
+    "mape": 34.49368397538989,
+    "last_trained_at": "2025-08-28T04:42:55.752506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI ARUN": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI ARUN",
+    "mae": 60.76399230412208,
+    "mape": 11.033455708576664,
+    "last_trained_at": "2025-08-28T04:42:55.887510Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GITET ARUN (GEDUNG BARU)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GITET ARUN (GEDUNG BARU)",
+    "mae": 5.800610348000191,
+    "mape": 0.8619231969532969,
+    "last_trained_at": "2025-08-28T04:42:56.024506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH ULEE GLEE (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH ULEE GLEE (SCADA)",
+    "mae": 16.75068664381979,
+    "mape": 54.0333372876904,
+    "last_trained_at": "2025-08-28T04:42:56.131508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI TAKENGON (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI TAKENGON (SCADA)",
+    "mae": 7.264575195335785,
+    "mape": 7.344443369423019,
+    "last_trained_at": "2025-08-28T04:42:56.270505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KEUDE BING": {
+    "service": "[UIW ACEH] ULP KEUDE BING",
+    "mae": 118.47500007250346,
+    "mape": 90.43255501342566,
+    "last_trained_at": "2025-08-28T04:42:56.361508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH CALANG (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH CALANG (SCADA)",
+    "mae": 73.08089447021484,
+    "mape": 253.9167944543047,
+    "last_trained_at": "2025-08-28T04:42:56.489506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH TEUNOM (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH TEUNOM (SCADA)",
+    "mae": 109.19963684082032,
+    "mape": 373.72841558984584,
+    "last_trained_at": "2025-08-28T04:42:56.613506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP CALANG (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP CALANG (FO TELKOM KE FO ICON)",
+    "mae": 58.58807982839644,
+    "mape": 105.32541066285914,
+    "last_trained_at": "2025-08-28T04:42:56.746505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LANGSA BARU (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LANGSA BARU (SCADA)",
+    "mae": 115.24991607910485,
+    "mape": 46.041228758741916,
+    "last_trained_at": "2025-08-28T04:42:56.856508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH PANTON LABU (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH PANTON LABU (SCADA)",
+    "mae": 125.75012206914835,
+    "mape": 18.49274153243807,
+    "last_trained_at": "2025-08-28T04:42:56.974513Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP PANTON LABU": {
+    "service": "[UIW ACEH] ULP PANTON LABU",
+    "mae": 205.33342742927684,
+    "mape": 29.166867155018654,
+    "last_trained_at": "2025-08-28T04:42:57.090509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP JEURAM (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP JEURAM (FO TELKOM KE FO ICON)",
+    "mae": 250.00014747213572,
+    "mape": 31.56634026277682,
+    "last_trained_at": "2025-08-28T04:42:57.189507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 SIGLI": {
+    "service": "[UID ACEH] UP3 SIGLI",
+    "mae": 33.266982486305224,
+    "mape": 47.07959074814212,
+    "last_trained_at": "2025-08-28T04:42:57.330513Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SINGKIL (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SINGKIL (SCADA)",
+    "mae": 7.546455383300781,
+    "mape": 69.55156821470993,
+    "last_trained_at": "2025-08-28T04:42:57.456519Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH CALANG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH CALANG (SCADA)",
+    "mae": 102.2017988333999,
+    "mape": 38.06416243089814,
+    "last_trained_at": "2025-08-28T12:36:06.413643Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP CALANG (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP CALANG (FO TELKOM KE FO ICON)",
+    "mae": 43.0,
+    "mape": 26.380422988951167,
+    "last_trained_at": "2025-08-28T04:42:57.699509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KOTA FAJAR (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KOTA FAJAR (SCADA)",
+    "mae": 50.045653343055164,
+    "mape": 125.30406250136197,
+    "last_trained_at": "2025-08-28T04:42:57.837506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH BAKONGAN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BAKONGAN (SCADA)",
+    "mae": 56.961774113158754,
+    "mape": 84.42355016087298,
+    "last_trained_at": "2025-08-28T07:28:06.751560Z",
+    "last_data_date": "2025-04-27"
+  },
+  "[UID ACEH] ULP TAPAK TUAN (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP TAPAK TUAN (FO TELKOM KE FO ICON)",
+    "mae": 47.62802759806315,
+    "mape": 41.53170682927941,
+    "last_trained_at": "2025-08-28T04:42:58.100519Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KOTA FAJAR (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP KOTA FAJAR (FO TELKOM KE FO ICON)",
+    "mae": 48.51384735107422,
+    "mape": 42.47407293127429,
+    "last_trained_at": "2025-08-28T04:42:58.216516Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] ULPLTD LAMNO (SCADA)": {
+    "service": "[UID ACEH - UP2D] ULPLTD LAMNO (SCADA)",
+    "mae": 54.73906162911697,
+    "mape": 161.05590405896947,
+    "last_trained_at": "2025-08-28T04:42:58.352510Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KOTA LHOKSEUMAWE": {
+    "service": "[UID ACEH] ULP KOTA LHOKSEUMAWE",
+    "mae": 91.9023222901451,
+    "mape": 318.0845787312813,
+    "last_trained_at": "2025-08-28T04:42:58.486509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PULO 3 (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PULO 3 (SCADA)",
+    "mae": 88.95842691757717,
+    "mape": 33.826003483618635,
+    "last_trained_at": "2025-08-28T04:42:58.622515Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] ULPLTMG ARUN (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] ULPLTMG ARUN (SCADA)",
+    "mae": 100.40061035016552,
+    "mape": 52.943080371167916,
+    "last_trained_at": "2025-08-28T04:42:58.731509Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 SUBULUSSALAM (SCADA)": {
+    "service": "[UID ACEH - UP2D] UP3 SUBULUSSALAM (SCADA)",
+    "mae": 6.250057220458984,
+    "mape": 11.363682602391098,
+    "last_trained_at": "2025-08-28T04:42:58.837506Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PAYA TUMPI (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PAYA TUMPI (SCADA)",
+    "mae": 31.546871184454556,
+    "mape": 24.6343353427312,
+    "last_trained_at": "2025-08-28T04:42:58.970519Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SP ULIM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SP ULIM (SCADA)",
+    "mae": 30.2665233660567,
+    "mape": 685.3572351223996,
+    "last_trained_at": "2025-08-28T04:42:59.092508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP IDI": {
+    "service": "[UID ACEH] ULP IDI",
+    "mae": 40.43012380506843,
+    "mape": 186.80251013659012,
+    "last_trained_at": "2025-08-28T04:42:59.223524Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH JANARATA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH JANARATA (SCADA)",
+    "mae": 131.63225869533113,
+    "mape": 122.33436056360698,
+    "last_trained_at": "2025-08-28T04:42:59.363520Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LAMPAHAN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LAMPAHAN (SCADA)",
+    "mae": 164.43830871502595,
+    "mape": 919.0230412113932,
+    "last_trained_at": "2025-08-28T04:42:59.506512Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI TAKENGON (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI TAKENGON (SCADA)",
+    "mae": 4.3250935865216915,
+    "mape": 2.4511266289900258,
+    "last_trained_at": "2025-08-28T04:42:59.636516Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH DEDALU (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH DEDALU (SCADA)",
+    "mae": 25.069694994672336,
+    "mape": 46.46158924828572,
+    "last_trained_at": "2025-08-28T04:42:59.773508Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP TAKENGON (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP TAKENGON (FO TELKOM KE FO ICON)",
+    "mae": 214.00033569335938,
+    "mape": 50.682001833590675,
+    "last_trained_at": "2025-08-28T04:42:59.880505Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP JANARATA (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP JANARATA (FO TELKOM KE FO ICON)",
+    "mae": 27.00220489501953,
+    "mape": 14.212833105829162,
+    "last_trained_at": "2025-08-28T04:43:00.003513Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SINGKIL": {
+    "service": "[UID ACEH] ULP SINGKIL",
+    "mae": 77.5244436274952,
+    "mape": 473.3079205067245,
+    "last_trained_at": "2025-08-28T04:43:00.143507Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PERLAK (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PERLAK (SCADA)",
+    "mae": 71.74057209966706,
+    "mape": 36.58920601597543,
+    "last_trained_at": "2025-08-28T04:43:00.254586Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SIMPANG 4 (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SIMPANG 4 (SCADA)",
+    "mae": 339.7498922307859,
+    "mape": 88.71582078744925,
+    "last_trained_at": "2025-08-28T04:43:00.376593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH NAGAN RAYA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH NAGAN RAYA (SCADA)",
+    "mae": 4.500061977654697,
+    "mape": 15.517979702651303,
+    "last_trained_at": "2025-08-28T04:43:00.482584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP BIREUN": {
+    "service": "[UIW ACEH] ULP BIREUN",
+    "mae": 56.333333333333336,
+    "mape": 29.80599647266314,
+    "last_trained_at": "2025-08-28T04:43:00.575584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT PEMATANG SIANTAR] GI KUTACANE": {
+    "service": "[UIP3BS - UPT PEMATANG SIANTAR] GI KUTACANE",
+    "mae": 64.80034332256764,
+    "mape": 15.873296246271664,
+    "last_trained_at": "2025-08-28T04:43:00.715596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP SAMALANGA": {
+    "service": "[UIW ACEH] ULP SAMALANGA",
+    "mae": 126.25,
+    "mape": 40.79159935379645,
+    "last_trained_at": "2025-08-28T04:43:00.813590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 LHOKSEUMAWE": {
+    "service": "[UIW ACEH] UP3 LHOKSEUMAWE",
+    "mae": 44.666853586755074,
+    "mape": 29.58264922401633,
+    "last_trained_at": "2025-08-28T04:43:00.918584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH - SCADA] GI SINGKIL 150 KV (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH - SCADA] GI SINGKIL 150 KV (SCADA)",
+    "mae": 66.37484741210938,
+    "mape": 22.24994008228032,
+    "last_trained_at": "2025-08-28T04:43:01.032598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP SIGLI": {
+    "service": "[UIW ACEH] ULP SIGLI",
+    "mae": 74.49999999254942,
+    "mape": 677.2727262875267,
+    "last_trained_at": "2025-08-28T04:43:01.121584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH GANDA PURA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH GANDA PURA (SCADA)",
+    "mae": 54.125000001338776,
+    "mape": 26.7926417220932,
+    "last_trained_at": "2025-08-28T04:43:01.233594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP SUMBAGUT] UPP SUMBAGUT 1 (BANDA ACEH)": {
+    "service": "[UIP SUMBAGUT] UPP SUMBAGUT 1 (BANDA ACEH)",
+    "mae": 91.24872621238079,
+    "mape": 52.421594262287776,
+    "last_trained_at": "2025-08-28T04:43:01.398591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] KANTOR PLN UP2D": {
+    "service": "[UIW ACEH] KANTOR PLN UP2D",
+    "mae": 28.99999997607665,
+    "mape": 69.04761891199915,
+    "last_trained_at": "2025-08-28T04:43:01.491584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BANDA ACEH (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BANDA ACEH (SCADA)",
+    "mae": 32.000000000282725,
+    "mape": 21.052631579681584,
+    "last_trained_at": "2025-08-28T04:43:01.580598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BIREUN (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BIREUN (SCADA)",
+    "mae": 29.000335776305334,
+    "mape": 12.1339972722546,
+    "last_trained_at": "2025-08-28T04:43:01.691593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI LHOKSUMAWE (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI LHOKSUMAWE (SCADA)",
+    "mae": 1.4667030334472657,
+    "mape": 2.2917555438147654,
+    "last_trained_at": "2025-08-28T04:43:01.823584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI NAGAN RAYA (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI NAGAN RAYA (SCADA)",
+    "mae": 33.60896937162038,
+    "mape": 21.884804128790584,
+    "last_trained_at": "2025-08-28T04:43:01.961593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI SIGLI (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI SIGLI (SCADA)",
+    "mae": 10.366878605738748,
+    "mape": 17.52378815108368,
+    "last_trained_at": "2025-08-28T04:43:02.088589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI SAMALANGA (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI SAMALANGA (SCADA)",
+    "mae": 51.78947368520312,
+    "mape": 14.516197873175713,
+    "last_trained_at": "2025-08-28T04:43:02.198585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BLANG PIDIE (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BLANG PIDIE (SCADA)",
+    "mae": 26.1030895721827,
+    "mape": 58.32135524446552,
+    "last_trained_at": "2025-08-28T04:43:02.342584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT PEMATANG SIANTAR] GI SUBULUSALLAM 150 KV (SCADA)": {
+    "service": "[UIP3BS - UPT PEMATANG SIANTAR] GI SUBULUSALLAM 150 KV (SCADA)",
+    "mae": 227.99999999580905,
+    "mape": 158.33333332120674,
+    "last_trained_at": "2025-08-28T04:43:02.442594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BIREUN": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BIREUN",
+    "mae": 296.9999999500578,
+    "mape": 1414.2857073209893,
+    "last_trained_at": "2025-08-28T04:43:02.537584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI SIGLI": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI SIGLI",
+    "mae": 0.20000761514529755,
+    "mape": 2.857214066153231,
+    "last_trained_at": "2025-08-28T04:43:02.651584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI SAMALANGA": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI SAMALANGA",
+    "mae": 32.368421052447765,
+    "mape": 10.533053005630762,
+    "last_trained_at": "2025-08-28T04:43:02.747595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BLANG PIDIE": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BLANG PIDIE",
+    "mae": 54.36973889703222,
+    "mape": 12.558282159838388,
+    "last_trained_at": "2025-08-28T04:43:02.887584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT PEMATANG SIANTAR] GI SUBULUSALAM": {
+    "service": "[UIP3BS - UPT PEMATANG SIANTAR] GI SUBULUSALAM",
+    "mae": 111.0000000457512,
+    "mape": 28.244274827377957,
+    "last_trained_at": "2025-08-28T04:43:02.979588Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI KRUENG RAYA": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI KRUENG RAYA",
+    "mae": 74.51923235697562,
+    "mape": 41.39911645846707,
+    "last_trained_at": "2025-08-28T04:43:03.117584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI ULEE KARENG": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI ULEE KARENG",
+    "mae": 22.020175390178345,
+    "mape": 13.395780809783089,
+    "last_trained_at": "2025-08-28T04:43:03.244597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI NAGAN RAYA": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI NAGAN RAYA",
+    "mae": 8.000133196726287,
+    "mape": 3.433789764013642,
+    "last_trained_at": "2025-08-28T04:43:03.377584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI NAGAN RAYA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI NAGAN RAYA (SCADA)",
+    "mae": 3.6000057101249707,
+    "mape": 12.413855776143965,
+    "last_trained_at": "2025-08-28T04:43:03.482590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH JEURAM (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH JEURAM (SCADA)",
+    "mae": 93.5999942738563,
+    "mape": 69.045274957514,
+    "last_trained_at": "2025-08-28T04:43:03.593584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI SIGLI (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI SIGLI (SCADA)",
+    "mae": 79.49999998509884,
+    "mape": 722.7272716127645,
+    "last_trained_at": "2025-08-28T04:43:03.687602Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] PLTD COT ABEU": {
+    "service": "[UIW ACEH - UP2D] PLTD COT ABEU",
+    "mae": 22.000350952148438,
+    "mape": 11.282159124490057,
+    "last_trained_at": "2025-08-28T04:43:03.813591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] PLN UP2D": {
+    "service": "[UIW ACEH] PLN UP2D",
+    "mae": 208.50000001274748,
+    "mape": 496.4285717602661,
+    "last_trained_at": "2025-08-28T04:43:03.903588Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH – UP2D] UP3 MEULABOH (ROIP)": {
+    "service": "[UIW ACEH – UP2D] UP3 MEULABOH (ROIP)",
+    "mae": 13.250656127929688,
+    "mape": 23.289087516760752,
+    "last_trained_at": "2025-08-28T04:43:04.011591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH RS MEULABOH (SCADA) ": {
+    "service": "[UIW ACEH - UP2D] GH RS MEULABOH (SCADA) ",
+    "mae": 13.250656127929688,
+    "mape": 23.289087516760752,
+    "last_trained_at": "2025-08-28T04:43:04.117584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LABUHAN HAJI (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LABUHAN HAJI (SCADA)",
+    "mae": 4.667162577311198,
+    "mape": 16.093292888936052,
+    "last_trained_at": "2025-08-28T04:43:04.224589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KUTA PADANG / MEULABOH (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH KUTA PADANG / MEULABOH (SCADA)",
+    "mae": 13.250656127929688,
+    "mape": 23.289087516760752,
+    "last_trained_at": "2025-08-28T04:43:04.336584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH ULPLTD SETIA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH ULPLTD SETIA (SCADA)",
+    "mae": 6.000000009934106,
+    "mape": 20.68965526272385,
+    "last_trained_at": "2025-08-28T04:43:04.435591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI BLANG PIDIE (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI BLANG PIDIE (SCADA)",
+    "mae": 6.000000009934106,
+    "mape": 20.68965526272385,
+    "last_trained_at": "2025-08-28T04:43:04.535589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 SUBULUSSALAM": {
+    "service": "[UIW ACEH] UP3 SUBULUSSALAM",
+    "mae": 190.0,
+    "mape": 316.6664031057647,
+    "last_trained_at": "2025-08-28T04:43:04.644585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI PANGKALAN BRANDAN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI PANGKALAN BRANDAN (SCADA)",
+    "mae": 54.6666666907258,
+    "mape": 49.249249257998024,
+    "last_trained_at": "2025-08-28T04:43:04.738584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS-UP2B SUMBAGUT] GI LANGSA - GI PANGKALAN BRANDAN": {
+    "service": "[UIP3BS-UP2B SUMBAGUT] GI LANGSA - GI PANGKALAN BRANDAN",
+    "mae": 19.40030517578125,
+    "mape": 7.91846364539511,
+    "last_trained_at": "2025-08-28T04:43:04.843584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 MEULABOH": {
+    "service": "[UIW ACEH] UP3 MEULABOH",
+    "mae": 11.00000001117587,
+    "mape": 20.000000101598815,
+    "last_trained_at": "2025-08-28T04:43:04.942586Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP MATANG GLP 2": {
+    "service": "[UIW ACEH] ULP MATANG GLP 2",
+    "mae": 11.5,
+    "mape": 6.927710843373494,
+    "last_trained_at": "2025-08-28T04:43:05.035589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH KRUENG GEUKUH (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH KRUENG GEUKUH (SCADA)",
+    "mae": 137.50036621047184,
+    "mape": 654.7628385525067,
+    "last_trained_at": "2025-08-28T04:43:05.154589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI ARUN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI ARUN (SCADA)",
+    "mae": 368.0,
+    "mape": 364.3564356435644,
+    "last_trained_at": "2025-08-28T04:43:05.251594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KRG. GEUKUH": {
+    "service": "[UIW ACEH] ULP KRG. GEUKUH",
+    "mae": 68.75064086844213,
+    "mape": 327.38187770255314,
+    "last_trained_at": "2025-08-28T04:43:05.387586Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP MEUREDU": {
+    "service": "[UIW ACEH] ULP MEUREDU",
+    "mae": 196.33333335261946,
+    "mape": 110.92278719191096,
+    "last_trained_at": "2025-08-28T04:43:05.487592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI BIREUN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI BIREUN (SCADA)",
+    "mae": 83.50000000954606,
+    "mape": 33.40000001150128,
+    "last_trained_at": "2025-08-28T04:43:05.635584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH COT GAPU (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH COT GAPU (SCADA)",
+    "mae": 83.50000000954606,
+    "mape": 33.40000001150128,
+    "last_trained_at": "2025-08-28T04:43:05.724592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH MATANG (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH MATANG (SCADA)",
+    "mae": 83.50000000954606,
+    "mape": 33.40000001150128,
+    "last_trained_at": "2025-08-28T04:43:05.828600Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH TEUNOM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH TEUNOM (SCADA)",
+    "mae": 54.76515568116926,
+    "mape": 86.07290690151295,
+    "last_trained_at": "2025-08-28T04:43:06.001595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP LHOKSUKON": {
+    "service": "[UID ACEH] ULP LHOKSUKON",
+    "mae": 34.925764086501054,
+    "mape": 70.16177661729131,
+    "last_trained_at": "2025-08-28T04:43:06.133597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP PANTON LABU": {
+    "service": "[UID ACEH] ULP PANTON LABU",
+    "mae": 73.04436385325971,
+    "mape": 158.05271966700604,
+    "last_trained_at": "2025-08-28T04:43:06.278592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SAMALANGA": {
+    "service": "[UID ACEH] ULP SAMALANGA",
+    "mae": 445.8522911058535,
+    "mape": 1578.8883902554128,
+    "last_trained_at": "2025-08-28T04:43:06.417590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SUBULUSSALAM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SUBULUSSALAM (SCADA)",
+    "mae": 108.10912058615268,
+    "mape": 111.84143120355317,
+    "last_trained_at": "2025-08-28T04:43:06.547584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 SUBULUSSALAM": {
+    "service": "[UID ACEH] UP3 SUBULUSSALAM",
+    "mae": 30.979582785308594,
+    "mape": 123.98715239139979,
+    "last_trained_at": "2025-08-28T04:43:06.673584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SUBULUSSALAM KOTA": {
+    "service": "[UID ACEH] ULP SUBULUSSALAM KOTA",
+    "mae": 42.353549004896195,
+    "mape": 185.15663484614308,
+    "last_trained_at": "2025-08-28T04:43:06.807590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH RSUZA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH RSUZA (SCADA)",
+    "mae": 2.875028610229492,
+    "mape": 5.227368365634572,
+    "last_trained_at": "2025-08-28T04:43:06.913584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] GH JANTHO (APKT)": {
+    "service": "[UID ACEH] GH JANTHO (APKT)",
+    "mae": 135.6027793877635,
+    "mape": 83.35451535259033,
+    "last_trained_at": "2025-08-28T04:43:07.055599Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP JANTHO": {
+    "service": "[UID ACEH] ULP JANTHO",
+    "mae": 113.12068983826869,
+    "mape": 86.8035176497147,
+    "last_trained_at": "2025-08-28T04:43:07.194585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI ULEE KARENG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI ULEE KARENG (SCADA)",
+    "mae": 10.142938886369977,
+    "mape": 9.305616664156268,
+    "last_trained_at": "2025-08-28T04:43:07.318584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP GANDAPURA": {
+    "service": "[UID ACEH] ULP GANDAPURA",
+    "mae": 47.89656710397685,
+    "mape": 225.53701260569161,
+    "last_trained_at": "2025-08-28T04:43:07.452593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI ARUN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI ARUN (SCADA)",
+    "mae": 93.30000000102446,
+    "mape": 147.53954176211636,
+    "last_trained_at": "2025-08-28T04:43:07.544584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LABUHAN HAJI (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LABUHAN HAJI (SCADA)",
+    "mae": 12.821261876117207,
+    "mape": 5.532186021751844,
+    "last_trained_at": "2025-08-28T04:43:07.679584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP GEUDONG": {
+    "service": "[UID ACEH] ULP GEUDONG",
+    "mae": 47.69333171841572,
+    "mape": 58.34979776014014,
+    "last_trained_at": "2025-08-28T04:43:07.817590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH ULEE GLEE (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH ULEE GLEE (SCADA)",
+    "mae": 75.1418691802358,
+    "mape": 107.38251797689603,
+    "last_trained_at": "2025-08-28T04:43:07.956585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KOTA LANGSA": {
+    "service": "[UID ACEH] ULP KOTA LANGSA",
+    "mae": 35.327428936667275,
+    "mape": 145.724385214045,
+    "last_trained_at": "2025-08-28T04:43:08.089584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 LANGSA (SCADA)": {
+    "service": "[UID ACEH - UP2D] UP3 LANGSA (SCADA)",
+    "mae": 3.111111110981761,
+    "mape": 4.14141414130096,
+    "last_trained_at": "2025-08-28T04:43:08.248598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 LANGSA": {
+    "service": "[UID ACEH] UP3 LANGSA",
+    "mae": 129.13918590347745,
+    "mape": 165.93915851081053,
+    "last_trained_at": "2025-08-28T04:43:08.383590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LANGSA BARU (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LANGSA BARU (SCADA)",
+    "mae": 48.38125814382719,
+    "mape": 64.28319112505898,
+    "last_trained_at": "2025-08-28T04:43:08.503584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KODAM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KODAM (SCADA)",
+    "mae": 37.636545701079406,
+    "mape": 8.33385562242322,
+    "last_trained_at": "2025-08-28T04:43:08.622596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH ULPLTD SETIA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH ULPLTD SETIA (SCADA)",
+    "mae": 0.31442260675976463,
+    "mape": 0.13553239266177208,
+    "last_trained_at": "2025-08-28T04:43:08.749584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI KRUENG RAYA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI KRUENG RAYA (SCADA)",
+    "mae": 34.309778001728574,
+    "mape": 39.12301623364146,
+    "last_trained_at": "2025-08-28T04:43:08.889594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI SAMALANGA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI SAMALANGA (SCADA)",
+    "mae": 0.4112571289571095,
+    "mape": 0.3815395254771427,
+    "last_trained_at": "2025-08-28T04:43:09.024584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PT SBA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PT SBA (SCADA)",
+    "mae": 141.44444444390118,
+    "mape": 44.677106056965144,
+    "last_trained_at": "2025-08-28T04:43:09.115584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI BLANG PIDIE (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI BLANG PIDIE (SCADA)",
+    "mae": 0.41169738703320213,
+    "mape": 0.17787812455811783,
+    "last_trained_at": "2025-08-28T04:43:09.241584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI MEULABOH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI MEULABOH (SCADA)",
+    "mae": 139.22486248947268,
+    "mape": 60.7396557937171,
+    "last_trained_at": "2025-08-28T04:43:09.380596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 MEULABOH (SCADA)": {
+    "service": "[UID ACEH - UP2D] UP3 MEULABOH (SCADA)",
+    "mae": 16.932497262838297,
+    "mape": 15.624301032631477,
+    "last_trained_at": "2025-08-28T04:43:09.519584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] PLTD COT ABEU": {
+    "service": "[UID ACEH - UP2D] PLTD COT ABEU",
+    "mae": 36.9921826466664,
+    "mape": 64.6612808061067,
+    "last_trained_at": "2025-08-28T04:43:09.670587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH BALOHAN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BALOHAN (SCADA)",
+    "mae": 43.11674187304876,
+    "mape": 39.87772351061443,
+    "last_trained_at": "2025-08-28T04:43:09.811588Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KK PIM": {
+    "service": "[UID ACEH - UP2D] GH KK PIM",
+    "mae": 6.90478243188201,
+    "mape": 6.014982383710697,
+    "last_trained_at": "2025-08-28T04:43:09.940584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH DPRA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH DPRA (SCADA)",
+    "mae": 40.545636610127985,
+    "mape": 8.403473511993763,
+    "last_trained_at": "2025-08-28T06:47:29.882726Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH RS MEULABOH (SCADA) ": {
+    "service": "[UID ACEH - UP2D] GH RS MEULABOH (SCADA) ",
+    "mae": 0.30040550235814106,
+    "mape": 0.5250463516251449,
+    "last_trained_at": "2025-08-28T04:43:10.197584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH GUBERNUR (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH GUBERNUR (SCADA)",
+    "mae": 6.1666666682964815,
+    "mape": 6.630824373815118,
+    "last_trained_at": "2025-08-28T04:43:10.294585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH RSU SIGLI (SCADA) ": {
+    "service": "[UID ACEH - UP2D] GH RSU SIGLI (SCADA) ",
+    "mae": 21.75263214335425,
+    "mape": 39.54599790228024,
+    "last_trained_at": "2025-08-28T04:43:10.421584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KERAMAT (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KERAMAT (SCADA)",
+    "mae": 151.27210507874705,
+    "mape": 76.85821826491983,
+    "last_trained_at": "2025-08-28T04:43:10.556592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LAMPULO (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LAMPULO (SCADA)",
+    "mae": 36.81836388308809,
+    "mape": 8.312526612142886,
+    "last_trained_at": "2025-08-28T04:43:10.682594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PKA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PKA (SCADA)",
+    "mae": 36.25003767047019,
+    "mape": 7.27828096417017,
+    "last_trained_at": "2025-08-28T04:43:10.809594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH RANTAU PANJANG PEUREULAK (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH RANTAU PANJANG PEUREULAK (SCADA)",
+    "mae": 84.66666666509894,
+    "mape": 46.907079907714134,
+    "last_trained_at": "2025-08-28T04:43:10.900584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LUENG BATA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LUENG BATA (SCADA)",
+    "mae": 7.42472012793102,
+    "mape": 5.319893132158068,
+    "last_trained_at": "2025-08-28T04:43:11.011589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SIGLI KOTA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SIGLI KOTA (SCADA)",
+    "mae": 0.125,
+    "mape": 0.22727272727272727,
+    "last_trained_at": "2025-08-28T04:43:11.100584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH BEUREUNUEN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BEUREUNUEN (SCADA)",
+    "mae": 74.16714159447778,
+    "mape": 47.80720388834004,
+    "last_trained_at": "2025-08-28T04:43:11.235594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 LHOKSEUMAWE (SCADA)": {
+    "service": "[UID ACEH - UP2D] UP3 LHOKSEUMAWE (SCADA)",
+    "mae": 1.0013211574599457,
+    "mape": 1.2834877175784751,
+    "last_trained_at": "2025-08-28T04:43:11.353584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI PANTON (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI PANTON (SCADA)",
+    "mae": 13.625057217606834,
+    "mape": 24.7727506370662,
+    "last_trained_at": "2025-08-28T04:43:11.470593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LANGSA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LANGSA (SCADA)",
+    "mae": 30.37449195115319,
+    "mape": 33.8714349417098,
+    "last_trained_at": "2025-08-28T04:43:11.600595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI TUALANG CUT (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI TUALANG CUT (SCADA)",
+    "mae": 3.111111110981761,
+    "mape": 4.14141414130096,
+    "last_trained_at": "2025-08-28T04:43:11.690584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH JEURAM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH JEURAM (SCADA)",
+    "mae": 98.9515232739025,
+    "mape": 45.75277380303244,
+    "last_trained_at": "2025-08-28T04:43:11.827596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI JANTHO (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI JANTHO (SCADA)",
+    "mae": 25.768147189937093,
+    "mape": 38.98420861588466,
+    "last_trained_at": "2025-08-28T04:43:11.970584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI SIGLI (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI SIGLI (SCADA)",
+    "mae": 0.5011039735632948,
+    "mape": 0.8353639663127503,
+    "last_trained_at": "2025-08-28T04:43:12.089584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KUTA PADANG / MEULABOH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KUTA PADANG / MEULABOH (SCADA)",
+    "mae": 21.260293006780557,
+    "mape": 23.44694896460235,
+    "last_trained_at": "2025-08-28T04:43:12.227601Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH NAGAN RAYA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH NAGAN RAYA (SCADA)",
+    "mae": 11.12611818345613,
+    "mape": 4.77682211139066,
+    "last_trained_at": "2025-08-28T04:43:12.344594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH COT GAPU (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH COT GAPU (SCADA)",
+    "mae": 38.34684475993907,
+    "mape": 8.29398109578775,
+    "last_trained_at": "2025-08-28T04:43:12.466591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI BIREUN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI BIREUN (SCADA)",
+    "mae": 0.125,
+    "mape": 0.22727272727272727,
+    "last_trained_at": "2025-08-28T04:43:12.557588Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH CUNDA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH CUNDA (SCADA)",
+    "mae": 4.444444444444445,
+    "mape": 5.409652076318743,
+    "last_trained_at": "2025-08-28T04:43:12.648593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LAMBARO (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LAMBARO (SCADA)",
+    "mae": 15.25,
+    "mape": 8.772470467385721,
+    "last_trained_at": "2025-08-28T04:43:12.739584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LAMGAPANG / ULEE KARENG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LAMGAPANG / ULEE KARENG (SCADA)",
+    "mae": 22.75,
+    "mape": 41.36363636363637,
+    "last_trained_at": "2025-08-28T04:43:12.830597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KRUENG GEUKUH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KRUENG GEUKUH (SCADA)",
+    "mae": 227.91390991066066,
+    "mape": 440.24950305339274,
+    "last_trained_at": "2025-08-28T04:43:12.952592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SIMPANG 4 (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SIMPANG 4 (SCADA)",
+    "mae": 45.92101961133233,
+    "mape": 6.862302678383292,
+    "last_trained_at": "2025-08-28T04:43:13.089595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH HAGUE (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH HAGUE (SCADA)",
+    "mae": 4.444444444444445,
+    "mape": 5.409652076318743,
+    "last_trained_at": "2025-08-28T04:43:13.180587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH GANDA PURA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH GANDA PURA (SCADA)",
+    "mae": 31.081065001414604,
+    "mape": 30.96285778371694,
+    "last_trained_at": "2025-08-28T17:29:41.365692Z",
+    "last_data_date": "2024-09-08"
+  },
+  "[UID ACEH - UP2D] GH BAYEUN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BAYEUN (SCADA)",
+    "mae": 44.531977655715274,
+    "mape": 27.65076140931902,
+    "last_trained_at": "2025-08-28T04:43:13.498599Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SAMALANGA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SAMALANGA (SCADA)",
+    "mae": 299.0454956079212,
+    "mape": 170.7929014345459,
+    "last_trained_at": "2025-08-28T04:43:13.678595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KRUENG CUT (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KRUENG CUT (SCADA)",
+    "mae": 0.125,
+    "mape": 0.22727272727272727,
+    "last_trained_at": "2025-08-28T04:43:13.793597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH TRIENG GADENG(SCADA)": {
+    "service": "[UID ACEH - UP2D] GH TRIENG GADENG(SCADA)",
+    "mae": 64.12243107744561,
+    "mape": 50.0851021742186,
+    "last_trained_at": "2025-08-28T04:43:13.963584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH UNSYIAH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH UNSYIAH (SCADA)",
+    "mae": 0.125,
+    "mape": 0.22727272727272727,
+    "last_trained_at": "2025-08-28T04:43:14.062585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH – UP2D] UP3 MEULABOH (ROIP)": {
+    "service": "[UID ACEH – UP2D] UP3 MEULABOH (ROIP)",
+    "mae": 13.298196315648967,
+    "mape": 8.982623822370801,
+    "last_trained_at": "2025-08-28T04:43:14.238593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 LHOKSEUMAWE (ROIP)": {
+    "service": "[UID ACEH - UP2D] UP3 LHOKSEUMAWE (ROIP)",
+    "mae": 1.0013211574599457,
+    "mape": 1.2834877175784751,
+    "last_trained_at": "2025-08-28T04:43:14.368596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH MATANG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH MATANG (SCADA)",
+    "mae": 55.317879994264025,
+    "mape": 14.432779879046523,
+    "last_trained_at": "2025-08-28T04:43:14.506585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI NAGAN RAYA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI NAGAN RAYA (SCADA)",
+    "mae": 11.126270294509597,
+    "mape": 4.776877460221937,
+    "last_trained_at": "2025-08-28T04:43:14.638584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KYRIYAD MURAYA HOTEL (SCADA) ": {
+    "service": "[UID ACEH - UP2D] GH KYRIYAD MURAYA HOTEL (SCADA) ",
+    "mae": 38.45472751907073,
+    "mape": 8.354379764391268,
+    "last_trained_at": "2025-08-28T04:43:14.769590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH PT MIFA II (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PT MIFA II (SCADA)",
+    "mae": 130.5,
+    "mape": 48.708513708513706,
+    "last_trained_at": "2025-08-28T04:43:14.863585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH HERMES HOTEL (SCADA) ": {
+    "service": "[UID ACEH - UP2D] GH HERMES HOTEL (SCADA) ",
+    "mae": 4.7502918328973465,
+    "mape": 8.636641301828481,
+    "last_trained_at": "2025-08-28T04:43:14.983600Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI LANGSA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI LANGSA (SCADA)",
+    "mae": 3.111111110981761,
+    "mape": 4.14141414130096,
+    "last_trained_at": "2025-08-28T04:43:15.087590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH LANGCANG GARAM (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH LANGCANG GARAM (SCADA)",
+    "mae": 3.7777777777777777,
+    "mape": 4.197530864197531,
+    "last_trained_at": "2025-08-28T04:43:15.188595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 MEULABOH": {
+    "service": "[UID ACEH] UP3 MEULABOH",
+    "mae": 26.40541029057931,
+    "mape": 43.56605181421309,
+    "last_trained_at": "2025-08-28T04:43:15.347586Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP JEURAM (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP JEURAM (FO TELKOM KE FO ICON)",
+    "mae": 60.0,
+    "mape": 19.867549668874172,
+    "last_trained_at": "2025-08-28T04:43:15.444590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KRG. GEUKUH": {
+    "service": "[UID ACEH] ULP KRG. GEUKUH",
+    "mae": 45.22137260378804,
+    "mape": 229.5060787494474,
+    "last_trained_at": "2025-08-28T04:43:15.577594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP LAMBARO": {
+    "service": "[UID ACEH] ULP LAMBARO",
+    "mae": 32.8669710153481,
+    "mape": 86.4478522967354,
+    "last_trained_at": "2025-08-28T04:43:15.707584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP RIMO": {
+    "service": "[UID ACEH] ULP RIMO",
+    "mae": 21.93990755022969,
+    "mape": 85.96452970008676,
+    "last_trained_at": "2025-08-28T04:43:15.830595Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP TAPAK TUAN": {
+    "service": "[UID ACEH] ULP TAPAK TUAN",
+    "mae": 108.76293436746346,
+    "mape": 161.33485281913664,
+    "last_trained_at": "2025-08-28T04:43:15.976586Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KOTA FAJAR": {
+    "service": "[UID ACEH] ULP KOTA FAJAR",
+    "mae": 125.34338251741913,
+    "mape": 165.07590856098304,
+    "last_trained_at": "2025-08-28T04:43:16.165584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP LABUHAN HAJI": {
+    "service": "[UID ACEH] ULP LABUHAN HAJI",
+    "mae": 65.11859436295927,
+    "mape": 63.79177190049957,
+    "last_trained_at": "2025-08-28T04:43:16.391594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP BLANG PIDIE": {
+    "service": "[UID ACEH] ULP BLANG PIDIE",
+    "mae": 45.490798951219766,
+    "mape": 66.6392376003318,
+    "last_trained_at": "2025-08-28T04:43:16.609593Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] GUDANG UP3 LANGSA (SAP)": {
+    "service": "[UID ACEH] GUDANG UP3 LANGSA (SAP)",
+    "mae": 47.408489017799084,
+    "mape": 69.2187702588654,
+    "last_trained_at": "2025-08-28T04:43:16.796599Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] PLN UP2D": {
+    "service": "[UID ACEH] PLN UP2D",
+    "mae": 17.7669796392632,
+    "mape": 80.26926316237532,
+    "last_trained_at": "2025-08-28T04:43:16.977597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP JEURAM": {
+    "service": "[UID ACEH] ULP JEURAM",
+    "mae": 83.09192962930538,
+    "mape": 31.001759222816617,
+    "last_trained_at": "2025-08-28T04:43:17.129584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP TAKENGON": {
+    "service": "[UID ACEH] ULP TAKENGON",
+    "mae": 23.231150020464238,
+    "mape": 55.10897867053802,
+    "last_trained_at": "2025-08-28T04:43:17.265598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP JANARATA": {
+    "service": "[UID ACEH] ULP JANARATA",
+    "mae": 132.98582331193998,
+    "mape": 394.39309461073384,
+    "last_trained_at": "2025-08-28T04:43:17.430596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP CALANG": {
+    "service": "[UID ACEH] ULP CALANG",
+    "mae": 122.51569659637215,
+    "mape": 448.42263472083266,
+    "last_trained_at": "2025-08-28T04:43:17.573584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP MERDUATI": {
+    "service": "[UID ACEH] ULP MERDUATI",
+    "mae": 33.34835487148828,
+    "mape": 65.91215868341793,
+    "last_trained_at": "2025-08-28T04:43:17.706591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KUTACANE": {
+    "service": "[UID ACEH] ULP KUTACANE",
+    "mae": 56.76906331431948,
+    "mape": 97.9531108129939,
+    "last_trained_at": "2025-08-28T04:43:17.905585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SYIAH KUALA": {
+    "service": "[UID ACEH] ULP SYIAH KUALA",
+    "mae": 108.43005074563229,
+    "mape": 63.01287801595539,
+    "last_trained_at": "2025-08-28T04:43:18.026585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP PEUREULAK": {
+    "service": "[UID ACEH] ULP PEUREULAK",
+    "mae": 57.27967410586362,
+    "mape": 136.20732925932077,
+    "last_trained_at": "2025-08-28T04:43:18.184598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KUALA SIMPANG": {
+    "service": "[UID ACEH] ULP KUALA SIMPANG",
+    "mae": 51.26224432999476,
+    "mape": 70.34649546430309,
+    "last_trained_at": "2025-08-28T04:43:18.334597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP KEUDE BING": {
+    "service": "[UID ACEH] ULP KEUDE BING",
+    "mae": 87.99236121368952,
+    "mape": 87.90249879018204,
+    "last_trained_at": "2025-08-28T04:43:18.505590Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 BANDA ACEH": {
+    "service": "[UID ACEH] UP3 BANDA ACEH",
+    "mae": 34.86432563063378,
+    "mape": 67.25128798502377,
+    "last_trained_at": "2025-08-28T04:43:18.644594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 LHOKSEUMAWE": {
+    "service": "[UID ACEH] UP3 LHOKSEUMAWE",
+    "mae": 36.18614875075097,
+    "mape": 64.80776557127346,
+    "last_trained_at": "2025-08-28T04:43:18.767584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP BIREUN": {
+    "service": "[UID ACEH] ULP BIREUN",
+    "mae": 95.98097737304245,
+    "mape": 230.53920999564968,
+    "last_trained_at": "2025-08-28T04:43:18.893585Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP MATANG GLP 2": {
+    "service": "[UID ACEH] ULP MATANG GLP 2",
+    "mae": 36.07985941227524,
+    "mape": 95.65153429234634,
+    "last_trained_at": "2025-08-28T04:43:19.030584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP MEUREDU": {
+    "service": "[UID ACEH] ULP MEUREDU",
+    "mae": 77.76496193748477,
+    "mape": 188.67453323848687,
+    "last_trained_at": "2025-08-28T04:43:19.152584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP BEURENUN": {
+    "service": "[UID ACEH] ULP BEURENUN",
+    "mae": 44.836135170337826,
+    "mape": 115.99844913402875,
+    "last_trained_at": "2025-08-28T04:43:19.318592Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SIGLI": {
+    "service": "[UID ACEH] ULP SIGLI",
+    "mae": 44.42724100955658,
+    "mape": 60.631125759140936,
+    "last_trained_at": "2025-08-28T04:43:19.463597Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] GUDANG UP3 BANDA ACEH (SAP)": {
+    "service": "[UID ACEH] GUDANG UP3 BANDA ACEH (SAP)",
+    "mae": 49.1450360640366,
+    "mape": 69.54275384011659,
+    "last_trained_at": "2025-08-28T04:43:19.576591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] KANTOR PELAYANAN KUTA BINJEI": {
+    "service": "[UID ACEH] KANTOR PELAYANAN KUTA BINJEI",
+    "mae": 39.99869537383782,
+    "mape": 60.94299203053946,
+    "last_trained_at": "2025-08-28T04:43:19.725584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP BLANG KEJEREN": {
+    "service": "[UID ACEH] ULP BLANG KEJEREN",
+    "mae": 26.82696533447597,
+    "mape": 12.23060846118103,
+    "last_trained_at": "2025-08-28T04:43:19.851594Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP SINABANG": {
+    "service": "[UID ACEH] ULP SINABANG",
+    "mae": 22.33768899266475,
+    "mape": 92.72520847280073,
+    "last_trained_at": "2025-08-28T04:43:19.957584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] GUDANG UP3 SUBULUSSALAM (SAP)": {
+    "service": "[UID ACEH] GUDANG UP3 SUBULUSSALAM (SAP)",
+    "mae": 41.10525349374594,
+    "mape": 78.29994294745012,
+    "last_trained_at": "2025-08-28T04:43:20.084589Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] UP3 BANDA ACEH GEDUNG BCC (BANDA ACEH COMMAND CENTER)": {
+    "service": "[UID ACEH] UP3 BANDA ACEH GEDUNG BCC (BANDA ACEH COMMAND CENTER)",
+    "mae": 45.930716197472066,
+    "mape": 59.09961811701717,
+    "last_trained_at": "2025-08-28T04:43:20.302587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP TEUNOM": {
+    "service": "[UID ACEH] ULP TEUNOM",
+    "mae": 105.7761703461525,
+    "mape": 511.4157730797662,
+    "last_trained_at": "2025-08-28T04:43:20.435584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP MEULABOH KOTA": {
+    "service": "[UID ACEH] ULP MEULABOH KOTA",
+    "mae": 35.197451456616236,
+    "mape": 65.9386226219366,
+    "last_trained_at": "2025-08-28T04:43:20.593587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] KANTOR WILAYAH NAD ": {
+    "service": "[UID ACEH] KANTOR WILAYAH NAD ",
+    "mae": 40.71313585720158,
+    "mape": 77.18211134192414,
+    "last_trained_at": "2025-08-28T04:43:20.723584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] KANTOR UP2D ACEH - UP2B SUMBAGUT": {
+    "service": "[UID ACEH - UP2D] KANTOR UP2D ACEH - UP2B SUMBAGUT",
+    "mae": 6.111307353143477,
+    "mape": 40.26421291303514,
+    "last_trained_at": "2025-08-28T04:43:20.815584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH ANGKUP ACEH TENGAH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH ANGKUP ACEH TENGAH (SCADA)",
+    "mae": 174.42861066825157,
+    "mape": 195.87051342560983,
+    "last_trained_at": "2025-08-28T17:20:37.292220Z",
+    "last_data_date": "2025-01-19"
+  },
+  "[UID ACEH - UP2D] ULP KUTA CANE (ROIP)": {
+    "service": "[UID ACEH - UP2D] ULP KUTA CANE (ROIP)",
+    "mae": 22.000022891705157,
+    "mape": 21.56863331547986,
+    "last_trained_at": "2025-08-28T04:43:21.062587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP SUMBAGUT] UPP SUMBAGUT 2": {
+    "service": "[UIP SUMBAGUT] UPP SUMBAGUT 2",
+    "mae": 25.80072727007792,
+    "mape": 18.048714893779263,
+    "last_trained_at": "2025-08-28T04:43:21.181584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] ULP BLANG KEJEREN (ROIP)": {
+    "service": "[UID ACEH - UP2D] ULP BLANG KEJEREN (ROIP)",
+    "mae": 34.50030518067069,
+    "mape": 15.753487291491803,
+    "last_trained_at": "2025-08-28T04:43:21.331598Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH BLANGKEJEREN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BLANGKEJEREN (SCADA)",
+    "mae": 41.66681543791976,
+    "mape": 23.809750511215963,
+    "last_trained_at": "2025-08-29T02:25:28.510014Z",
+    "last_data_date": "2024-09-29"
+  },
+  "[UID ACEH - UP2D] GH PANTON LABU (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH PANTON LABU (SCADA)",
+    "mae": 26.000152587580164,
+    "mape": 47.272896235161525,
+    "last_trained_at": "2025-08-28T04:43:21.542584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS-UP2B SUMBAGUT] GI LANGSA - GI LHOKSUMAWE": {
+    "service": "[UIP3BS-UP2B SUMBAGUT] GI LANGSA - GI LHOKSUMAWE",
+    "mae": 107.00000000174626,
+    "mape": 35.66666666683353,
+    "last_trained_at": "2025-08-28T04:43:21.636596Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL ROIP)": {
+    "service": "[UID ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL ROIP)",
+    "mae": 93.00000000023283,
+    "mape": 3100.0000007295357,
+    "last_trained_at": "2025-08-28T04:43:21.749591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] KANTOR PLN UP2D": {
+    "service": "[UID ACEH] KANTOR PLN UP2D",
+    "mae": 10.291554767017564,
+    "mape": 98.06377192564614,
+    "last_trained_at": "2025-08-28T04:43:21.869587Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] KANTOR WILAYAH ACEH (PLN-NET)": {
+    "service": "[UID ACEH] KANTOR WILAYAH ACEH (PLN-NET)",
+    "mae": 16.000389100424947,
+    "mape": 114.28533973932997,
+    "last_trained_at": "2025-08-28T04:43:21.979584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] KANTOR WILAYAH NAD (BACKHAUL)": {
+    "service": "[UID ACEH] KANTOR WILAYAH NAD (BACKHAUL)",
+    "mae": 16.00048065315932,
+    "mape": 114.28525161866372,
+    "last_trained_at": "2025-08-28T04:43:22.095591Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] - ULP SABANG": {
+    "service": "[UID ACEH] - ULP SABANG",
+    "mae": 1.0000572178978444,
+    "mape": 7.143163664993408,
+    "last_trained_at": "2025-08-28T04:43:22.203584Z",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI LANGSA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI LANGSA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI TUALANG CUT (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI TUALANG CUT (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH BAYEUN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH BAYEUN (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 LANGSA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] UP3 LANGSA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 LANGSA (ROIP)": {
+    "service": "[UIW ACEH - UP2D] UP3 LANGSA (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KOTA LANGSA": {
+    "service": "[UIW ACEH] ULP KOTA LANGSA",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 LANGSA": {
+    "service": "[UIW ACEH] UP3 LANGSA",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] GUDANG UP3 LANGSA (SAP)": {
+    "service": "[UIW ACEH] GUDANG UP3 LANGSA (SAP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GI SAMALANGA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GI SAMALANGA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP BEURENUN": {
+    "service": "[UIW ACEH] ULP BEURENUN",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP GEUDONG": {
+    "service": "[UIW ACEH] ULP GEUDONG",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP LAMBARO": {
+    "service": "[UIW ACEH] ULP LAMBARO",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 SIGLI": {
+    "service": "[UIW ACEH] UP3 SIGLI",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] UPT BANDA ACEH": {
+    "service": "[UIP3BS - UPT BANDA ACEH] UPT BANDA ACEH",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI BANDA ACEH": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI BANDA ACEH",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH LAMBARO (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH LAMBARO (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SUBULUSSALAM (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SUBULUSSALAM (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI IDIE": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI IDIE",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI IDIE (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI IDIE (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] UPT BANDA ACEH (SCADA)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] UPT BANDA ACEH (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI LHOKSUMAWE": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI LHOKSUMAWE",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH PERLAK (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH PERLAK (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 MEULABOH (SCADA)": {
+    "service": "[UIW ACEH - UP2D] UP3 MEULABOH (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KUALA SIMPANG": {
+    "service": "[UIW ACEH] ULP KUALA SIMPANG",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 SUBULUSSALAM (ROIP)": {
+    "service": "[UIW ACEH - UP2D] UP3 SUBULUSSALAM (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP KOTA LHOKSEUMAWE": {
+    "service": "[UIW ACEH] ULP KOTA LHOKSEUMAWE",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] KANTOR UP2D ACEH - UP2B SUMBAGUT": {
+    "service": "[UIW ACEH - UP2D] KANTOR UP2D ACEH - UP2B SUMBAGUT",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH HERMES HOTEL (SCADA) ": {
+    "service": "[UIW ACEH - UP2D] GH HERMES HOTEL (SCADA) ",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] DCC BARAT (UP3 MEULABOH)": {
+    "service": "[UIW ACEH - UP2D] DCC BARAT (UP3 MEULABOH)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] UP3 SIGLI (ROIP)": {
+    "service": "[UIW ACEH - UP2D] UP3 SIGLI (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SIGLI KOTA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SIGLI KOTA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH BEUREUNUEN (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH BEUREUNUEN (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP BLANG PIDIE (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP BLANG PIDIE (FO TELKOM KE FO ICON)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL SCADA)": {
+    "service": "[UIW ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL)": {
+    "service": "[UIW ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] UP3 BANDA ACEH": {
+    "service": "[UIW ACEH] UP3 BANDA ACEH",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP MERDUATI": {
+    "service": "[UIW ACEH] ULP MERDUATI",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH - UP2D] GH SAMALANGA (SCADA)": {
+    "service": "[UIW ACEH - UP2D] GH SAMALANGA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] KANTOR WILAYAH NAD ": {
+    "service": "[UIW ACEH] KANTOR WILAYAH NAD ",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP PEUREULAK": {
+    "service": "[UIW ACEH] ULP PEUREULAK",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP IDI": {
+    "service": "[UIW ACEH] ULP IDI",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIW ACEH] ULP LABUHAN HAJI (FO TELKOM KE FO ICON)": {
+    "service": "[UIW ACEH] ULP LABUHAN HAJI (FO TELKOM KE FO ICON)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 SUBULUSSALAM (ROIP)": {
+    "service": "[UID ACEH - UP2D] UP3 SUBULUSSALAM (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 LANGSA (ROIP)": {
+    "service": "[UID ACEH - UP2D] UP3 LANGSA (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI PANGKALAN BRANDAN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI PANGKALAN BRANDAN (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH KUTA BINJIE (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH KUTA BINJIE (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH IDI (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH IDI (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH AJUN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH AJUN (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] UP3 SIGLI (ROIP)": {
+    "service": "[UID ACEH - UP2D] UP3 SIGLI (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP LABUHAN HAJI (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP LABUHAN HAJI (FO TELKOM KE FO ICON)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] ULP BLANG PIDIE (FO TELKOM KE FO ICON)": {
+    "service": "[UID ACEH] ULP BLANG PIDIE (FO TELKOM KE FO ICON)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL SCADA)": {
+    "service": "[UID ACEH - UP2D] KANTOR UP2D ACEH (BACKHAUL SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH SINABANG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH SINABANG (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] ULP SINABANG (ROIP)": {
+    "service": "[UID ACEH - UP2D] ULP SINABANG (ROIP)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD LINE 1) ": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD LINE 1) ",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD LINE 2) ": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD LINE 2) ",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH IAIN (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH IAIN (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GI BANDA ACEH (SCADA)": {
+    "service": "[UID ACEH - UP2D] GI BANDA ACEH (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD)": {
+    "service": "[UIP3BS - UPT BANDA ACEH] GI ARUN - GI BIREUEN (LCD)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH BLANGPADANG (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH BLANGPADANG (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH - UP2D] GH MIFA (SCADA)": {
+    "service": "[UID ACEH - UP2D] GH MIFA (SCADA)",
+    "last_data_date": "2025-05-25"
+  },
+  "[UID ACEH] HO M2M SCADA TELKOMSEL": {
+    "service": "[UID ACEH] HO M2M SCADA TELKOMSEL",
+    "last_data_date": "2025-05-25"
+  }
+}
